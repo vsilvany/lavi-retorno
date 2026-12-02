@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>Lavi</title>
+<!--
+  Página de retorno do login oficial (Instagram e TikTok só aceitam endereço https).
+  Publicar como página estática da VS Studio (ex.: GitHub Pages) e registrar o endereço
+  dela como "Redirect URI" nas plataformas. Ela NÃO guarda nada: só repassa o código
+  para o Lavi que está esperando no próprio PC (127.0.0.1:47615, ver zelo/oauth.py).
+-->
+<style>body{font-family:Segoe UI,system-ui,sans-serif;background:#F4F3EF;display:flex;align-items:center;justify-content:center;height:100vh;margin:0}
+div{background:#fff;padding:32px 40px;border-radius:20px;text-align:center;max-width:420px;font-size:18px}</style>
+</head>
+<body>
+<div>Voltando para o Lavi…</div>
+<script>
+  var q = location.search;
+  if (/[?&]state=/.test(q)) location.replace("http://127.0.0.1:47615/retorno" + q);
+</script>
+</body>
+</html>
